@@ -7,3 +7,4 @@ Ze zijn bedoeld voor vergelijking van de schema's van FLINT en Wetsanalyse, met 
 
 [250724 discussie uitdrukking van rechtsbetrekkingen.docx](https://github.com/user-attachments/files/21773143/250724.discussie.uitdrukking.van.rechtsbetrekkingen.docx)
 
+[Over vrijheid in normatieve relaties en wetsanalyse.docx](https://github.com/user-attachments/files/22216871/Over.vrijheid.in.normatieve.relaties.en.wetsanalyse.docx)
