@@ -3,6 +3,8 @@
 Methodieken van gestructureerde analyse zoals Wetsanalyse en Norm Engineering zorgen voor een systematische, transparante en gedetailleerde vertaling van juridische regels naar digitale systemen door multidisciplinaire teams te betrekken, waaronder professionals uit de domeinen recht, beleid, ICT, datamodellering en communicatie. Door juridische analyse te combineren met realistische scenariotesten ondersteunen deze methodieken de ontwikkeling van juridisch juiste, uitlegbare en onderhoudbare systemen. 
 Het klinkt eenvoudig (“bepaal de relevante regelgeving en betrek de juiste mensen”), maar in de praktijk blijkt het juridisch werkgebied – het juridisch landschap - vaak diffuus, gelaagd en versnipperd. Vooral in het begin van een analyse heeft het multidisciplinair team vaak moeite om het juridisch landschap goed en volledig vast te stellen en vragen beantwoord te krijgen. Overzicht van wat wel en niet relevant is en de aanwezigheid van juridische en vakkennis is essentieel is om efficiënt tot resultaten te komen.
 
+<img width="1978" height="1282" alt="Scherm­afbeelding 2025-10-23 om 12 48 35" src="https://github.com/user-attachments/assets/d15067d9-e174-494a-936c-a9ecfbf1b155" />
+
 # Een sterke start: inzicht in regels, rollen en relaties
 
 Een gemeenschappelijk kenmerk van deze methodieken is dat projecten beginnen met het formuleren van de normatieve vragen of juridische probleemstelling, het bepalen van de relevante regelgeving en het identificeren van benodigde juristen, beleidsmakers en kenners van de uitvoeringspraktijk. Het is lastig om bij start helder te krijgen wat het juridisch landschap is, maar het blijkt ook vaak lastig om experts tijdens lopende projecten betrokken te krijgen. 
