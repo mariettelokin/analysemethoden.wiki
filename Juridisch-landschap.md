@@ -31,8 +31,8 @@ De primaire gebruikers van het platform zijn onder meer:
 
 # Documentatie
 
-Naast het prototype is een overzicht van requirements opgesteld. Prototype en requirements worden via regels.overheid.nl beschikbaar gesteld om deze ondersteuning van het analyseproces in tooling verder uit te werken.
-•	The Specifications Document (als download)
-•	Link to Figma Prototype: [Figma Link](https://www.figma.com/design/VzAQ3Xtai1sYGI8ppCwAmo/Digitale-Vertalingen?node-id=1076-3140&t=sOcC3th4gxoFdAAP-1) (werkt niet zonder toegang, dus als screenshot, misschien integreren met tekst hierboven?)
-•	Project Page on DSS's website: [Project webpage](https://digitalsocietyschool.org/project/digitale-vertalingen/)
-•	Project Video: [Youtube link](https://youtu.be/En3RIHdjRSc?si=QwT55irWp4x-D88L)
+* Naast het prototype is een overzicht van requirements opgesteld. Prototype en requirements worden via regels.overheid.nl beschikbaar gesteld om deze ondersteuning van het analyseproces in tooling verder uit te werken.
+* The Specifications Document (als download)
+* Link to Figma Prototype: [Figma Link](https://www.figma.com/design/VzAQ3Xtai1sYGI8ppCwAmo/Digitale-Vertalingen?node-id=1076-3140&t=sOcC3th4gxoFdAAP-1) (werkt niet zonder toegang, dus als screenshot, misschien integreren met tekst hierboven?)
+* Project Page on DSS's website: [Project webpage](https://digitalsocietyschool.org/project/digitale-vertalingen/)
+* Project Video: [Youtube link](https://youtu.be/En3RIHdjRSc?si=QwT55irWp4x-D88L)
