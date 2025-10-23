@@ -4,11 +4,11 @@ Hier kunnen documenten worden neergezet die interessant kunnen zijn voor onze di
 
 [Vergelijking Wetsanalyse, FLINT en HKBA.pptx](https://github.com/user-attachments/files/22216879/Vergelijking.Wetsanalyse.FLINT.en.HKBA.pptx)
 
-Vergelijking Flint en ODRL https://jurisinformaticscenter.github.io/jurisin2024/jurisin2024local_proceedings.pdf
-
 [Verschillen en overeenkomsten Calculemus-Flint en Wendbare wetsuitvoering  -  Alleen-lezen.pptx](https://github.com/user-attachments/files/23095592/Verschillen.en.overeenkomsten.Calculemus-Flint.en.Wendbare.wetsuitvoering.-.Alleen-lezen.pptx)
 
 [Betekenisvol samenwerken met HKBA en Wetsanalyse (Lokin & Op 't Land, FS-DvdI, 15okt2024) voor publicatie.pptx](https://github.com/user-attachments/files/23095593/Betekenisvol.samenwerken.met.HKBA.en.Wetsanalyse.Lokin.Op.t.Land.FS-DvdI.15okt2024.voor.publicatie.pptx)
+
+Vergelijking Flint en ODRL https://jurisinformaticscenter.github.io/jurisin2024/jurisin2024local_proceedings.pdf
 
 [20250502_Overzicht stavaza regelbeheer.docx](https://github.com/user-attachments/files/22492818/20250502_Overzicht.stavaza.regelbeheer.docx)
 
