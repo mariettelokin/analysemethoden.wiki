@@ -10,3 +10,5 @@ Vergelijking Flint en ODRL https://jurisinformaticscenter.github.io/jurisin2024/
 
 Link naar de overzichten op Miro:
 https://miro.com/app/board/uXjVK_wcX9s=/?moveToWidget=3458764593345323321&cot=14
+
+[Presentatie ecosysteem Wendbare Wetsuitvoering in een Digitale Rechtstaat v0.pptx](https://github.com/user-attachments/files/23095572/Presentatie.ecosysteem.Wendbare.Wetsuitvoering.in.een.Digitale.Rechtstaat.v0.pptx)
