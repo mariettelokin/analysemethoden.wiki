@@ -5,3 +5,6 @@ Hier kunnen documenten worden neergezet die interessant kunnen zijn voor onze di
 [Vergelijking Wetsanalyse, FLINT en HKBA.pptx](https://github.com/user-attachments/files/22216879/Vergelijking.Wetsanalyse.FLINT.en.HKBA.pptx)
 
 [20250502_Overzicht stavaza regelbeheer.docx](https://github.com/user-attachments/files/22492818/20250502_Overzicht.stavaza.regelbeheer.docx)
+
+Link naar de overzichten op Miro:
+https://miro.com/app/board/uXjVK_wcX9s=/?moveToWidget=3458764593345323321&cot=14
