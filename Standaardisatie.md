@@ -5,3 +5,6 @@ In dit document is aangegeven wat aan standaardisatie nodig of wenselijk zou zij
 Deze plaat geeft een overzicht van de verschillende standaarden in de route van wet naar werking:
 
 [20251023_Overzicht standaarden.pptx](https://github.com/user-attachments/files/23094593/20251023_Overzicht.standaarden.pptx)
+
+Link naar de overzichten op Miro:
+https://miro.com/app/board/uXjVK_wcX9s=/?moveToWidget=3458764593345323321&cot=14
