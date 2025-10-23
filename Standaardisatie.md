@@ -4,5 +4,4 @@ In dit document is aangegeven wat aan standaardisatie nodig of wenselijk zou zij
 
 Deze plaat geeft een overzicht van de verschillende standaarden in de route van wet naar werking:
 
-[20250923 Overzicht standaarden.pptx](https://github.com/user-attachments/files/22492840/20250923.Overzicht.standaarden.pptx)
-
+[20251023_Overzicht standaarden.pptx](https://github.com/user-attachments/files/23094593/20251023_Overzicht.standaarden.pptx)
