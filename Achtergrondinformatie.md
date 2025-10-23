@@ -4,6 +4,8 @@ Hier kunnen documenten worden neergezet die interessant kunnen zijn voor onze di
 
 [Vergelijking Wetsanalyse, FLINT en HKBA.pptx](https://github.com/user-attachments/files/22216879/Vergelijking.Wetsanalyse.FLINT.en.HKBA.pptx)
 
+Vergelijking Flint en ODRL https://jurisinformaticscenter.github.io/jurisin2024/jurisin2024local_proceedings.pdf
+
 [20250502_Overzicht stavaza regelbeheer.docx](https://github.com/user-attachments/files/22492818/20250502_Overzicht.stavaza.regelbeheer.docx)
 
 Link naar de overzichten op Miro:
