@@ -8,3 +8,7 @@ Deze plaat geeft een overzicht van de verschillende standaarden in de route van 
 
 Link naar de overzichten op Miro:
 https://miro.com/app/board/uXjVK_wcX9s=/?moveToWidget=3458764593345323321&cot=14
+
+Samenhang tussen concepten en regels volgens SBVR:
+
+<img width="1280" height="1108" alt="Verb concepts and rules" src="https://github.com/user-attachments/assets/d9a52ec4-1f96-4cbd-9fcd-86dc753e2202" />
