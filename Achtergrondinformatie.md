@@ -13,3 +13,5 @@ Vergelijking Flint en ODRL https://jurisinformaticscenter.github.io/jurisin2024/
 [20250502_Overzicht stavaza regelbeheer.docx](https://github.com/user-attachments/files/22492818/20250502_Overzicht.stavaza.regelbeheer.docx)
 
 [Presentatie ecosysteem Wendbare Wetsuitvoering in een Digitale Rechtstaat v0.pptx](https://github.com/user-attachments/files/23095572/Presentatie.ecosysteem.Wendbare.Wetsuitvoering.in.een.Digitale.Rechtstaat.v0.pptx)
+
+
