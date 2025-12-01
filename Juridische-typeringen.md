@@ -1,4 +1,4 @@
-Deze pagina bevat een document met juridische typeringen in wetgeving met voorbeelden. Daarnaast is een document met een discussie over uitdrukking van juridische concepten/typeringen in wetgeving opgenomen.
+Deze pagina bevat juridische typeringen in wetgeving met voorbeelden. Daarnaast is een document met een discussie over uitdrukking van juridische concepten/typeringen in wetgeving opgenomen.
 Ze zijn bedoeld voor vergelijking van de schema's van FLINT en Wetsanalyse, met het oog op het komen tot een standaardisering en modulaire aanpak voor analyses van juridische bronnen. 
 
 [20251201_Voorbeelden juridische typeringen.docx](https://github.com/user-attachments/files/23852194/20251201_Voorbeelden.juridische.typeringen.docx)
@@ -99,6 +99,12 @@ Ingeval het _arbeidsinkomen_ niet meer bedraagt dan € 43.071, bedraagt de arbe
 Wet motorrijtuigenbelasting 1994, artikel 23 en 24
 
 [https://wetten.overheid.nl/jci1.3:c:BWBR0006324&hoofdstuk=IV&afdeling=2&artikel=23&z=2025-01-01&g=2025-01-01](https://wetten.overheid.nl/jci1.3:c:BWBR0006324&hoofdstuk=IV&afdeling=2&artikel=23&z=2025-01-01&g=2025-01-01)
+
+<img width="454" height="149" alt="image" src="https://github.com/user-attachments/assets/25a98837-ad28-421e-a43e-8a9127d17be8" />
+
+<img width="454" height="158" alt="image" src="https://github.com/user-attachments/assets/7045ff92-a2ef-4963-a94b-2d2c175a1b76" />
+
+<img width="454" height="157" alt="image" src="https://github.com/user-attachments/assets/4f6bf94a-4f66-4387-817b-2f9c6c4bf26f" />
 
 ## Bevoegdheden
 
@@ -356,46 +362,7 @@ _Artikel 3.110, eerste lid, Wet inkomstenbelasting 2001_
 
 1. De voordelen uit eigen woning worden bij een eigenwoningwaarde van:
 
-
-**meer dan**
-
-**maar niet meer dan**
-
-**op jaarbasis**
-
-–
-
-€ 12.500
-
-nihil
-
-€ 12.500
-
-€ 25.000
-
-0,10% van deze waarde
-
-€ 25.000
-
-€ 50.000
-
-0,20% van deze waarde
-
-€ 50.000
-
-€ 75.000
-
-0,25% van deze waarde
-
-€ 75.000
-
-€ 1.330.000
-
-0,35% van deze waarde
-
-€ 1.330.000
-
-€ 4.655 vermeerderd met 2,35% van de eigenwoningwaarde voor zover deze uitgaat boven € 1.330.000
+<img width="809" height="400" alt="Scherm­afbeelding 2025-12-01 om 17 27 13" src="https://github.com/user-attachments/assets/95a7eb58-cc9d-4267-9323-f860b18b46d7" />
 
 ## Rariteiten
 
