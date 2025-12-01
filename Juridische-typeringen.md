@@ -7,8 +7,7 @@ Ze zijn bedoeld voor vergelijking van de schema's van FLINT en Wetsanalyse, met 
 
 [Over vrijheid in normatieve relaties en wetsanalyse.docx](https://github.com/user-attachments/files/22216871/Over.vrijheid.in.normatieve.relaties.en.wetsanalyse.docx)
 
-
-
+# Juridische typeringen in wetgeving
 
 > Written with [StackEdit](https://stackedit.io/).
 > Inhoudsopgave
