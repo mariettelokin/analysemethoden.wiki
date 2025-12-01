@@ -9,39 +9,6 @@ Ze zijn bedoeld voor vergelijking van de schema's van FLINT en Wetsanalyse, met 
 
 # Juridische typeringen in wetgeving
 
-> Written with [StackEdit](https://stackedit.io/).
-> Inhoudsopgave
-
-Begripsextensie
-
-Beleidsruimte
-
-Berekeningen
-
-Bevoegdheden
-
-Definities
-
-Facultatieve bepalingen
-
-Fictie
-
-Sancties
-
-Tijdvakken
-
-Uitzondering
-
-Van toepassing verklaring
-
-Verbod
-
-Verlof of vrijheid
-
-Waardetoekenning
-
-Rariteiten
-
 ## Begripsextensie
 
 _Art. 1.4 Pleegkind Wet IB 2001_
