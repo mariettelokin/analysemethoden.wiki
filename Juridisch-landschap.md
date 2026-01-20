@@ -1,6 +1,5 @@
 # Introductie
 
-(dit komt op regels.overheid onder lab, maar daar staat het nog niet)
 Methodieken van gestructureerde analyse zoals Wetsanalyse en Norm Engineering zorgen voor een systematische, transparante en gedetailleerde vertaling van juridische regels naar digitale systemen door multidisciplinaire teams te betrekken, waaronder professionals uit de domeinen recht, beleid, ICT, datamodellering en communicatie. Door juridische analyse te combineren met realistische scenariotesten ondersteunen deze methodieken de ontwikkeling van juridisch juiste, uitlegbare en onderhoudbare systemen. 
 Het klinkt eenvoudig (“bepaal de relevante regelgeving en betrek de juiste mensen”), maar in de praktijk blijkt het juridisch werkgebied – het juridisch landschap - vaak diffuus, gelaagd en versnipperd. Vooral in het begin van een analyse heeft het multidisciplinair team vaak moeite om het juridisch landschap goed en volledig vast te stellen en vragen beantwoord te krijgen. Overzicht van wat wel en niet relevant is en de aanwezigheid van juridische en vakkennis is essentieel is om efficiënt tot resultaten te komen.
 
@@ -35,7 +34,8 @@ De primaire gebruikers van het platform zijn onder meer:
 # Documentatie
 
 * Naast het prototype is een overzicht van requirements opgesteld. Prototype en requirements worden via regels.overheid.nl beschikbaar gesteld om deze ondersteuning van het analyseproces in tooling verder uit te werken.
-* The Specifications Document (als download)
+* The Specifications Document [Digtale Vertalingen_Specifications Document_Updated 24 Jan 2025.pdf](https://github.com/user-attachments/files/24732662/Digtale.Vertalingen_Specifications.Document_Updated.24.Jan.2025.pdf)
+
 * Link to Figma Prototype: [Figma Link](https://www.figma.com/design/VzAQ3Xtai1sYGI8ppCwAmo/Digitale-Vertalingen?node-id=1076-3140&t=sOcC3th4gxoFdAAP-1) (werkt niet zonder toegang, dus als screenshot, misschien integreren met tekst hierboven?)
 * Project Page on DSS's website: [Project webpage](https://digitalsocietyschool.org/project/digitale-vertalingen/)
 * Project Video: [Youtube link](https://youtu.be/En3RIHdjRSc?si=QwT55irWp4x-D88L)
