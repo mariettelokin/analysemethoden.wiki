@@ -10,4 +10,5 @@ Dit document bevat een bijgewerkte versie van het bovenstaande.
 
 Generiek proces (13-4-2026)
 
-![IMG_1734](https://github.com/user-attachments/assets/27beecf1-f700-442c-a17e-440c44a9dcfb)
+![IMG_1734](https://github.com/user-attachments/assets/9fbcd41c-5eba-4698-8374-a19cd36558cb)
+
