@@ -7,3 +7,6 @@ Voorbeeld uit een eerder traject: Weten waarom je een bepaalde module moet uitvo
 [260413.modulaire.aanpak.analyse.van.wetgeving.docx](https://github.com/user-attachments/files/26670941/260413.modulaire.aanpak.analyse.van.wetgeving.docx)
 
 Dit document bevat een bijgewerkte versie van het bovenstaande. 
+
+
+![IMG_1734](https://github.com/user-attachments/assets/27beecf1-f700-442c-a17e-440c44a9dcfb)
